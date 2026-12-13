@@ -196,7 +196,7 @@ The calibration is keyed by the question's wording and options, never its id, an
 reordering them finds the same calibration. Change the instructions or any option's name or description and the question
 no longer finds it, so its answers fall back to the temperatures alone.
 
-On Wikipedia toxicity's 2,040 calibration rows (`results/taskcal_general_v5c_e4b.md`):
+On Wikipedia toxicity's 1,940 calibration rows (`results/taskcal_general_v5c_e4b.md`):
 
 | Method (gold_test, 3,060 comments) | MAE (lower is better) | ρ(top p, agreement) (higher is better) |
 |---|---|---|
@@ -210,7 +210,7 @@ correlation between the model's top probability and how much a comment's raters 
 ([chapter 11](11-evaluation.md), sections 11.2 and 11.3). For comparison, half of each comment's raters predict the
 other half's agreement at ρ 0.165 (`scripts/split_half.py`). That figure is not a ceiling. A model is scored against the
 agreement of the whole panel of about 10 raters, which is measured more precisely than the agreement of half of it.
-Fitted on 100 random `gold_calib` rows instead of all 2,040, task calibration did almost as well (the E4B head: MAE
+Fitted on 100 random `gold_calib` rows instead of all 1,940, task calibration did almost as well (the E4B head: MAE
 0.230 and ρ +0.337, means over five draws).
 
 **On a task of your own.** Use task calibration for a question with at least 100 labelled `gold_calib` rows, and give

@@ -95,9 +95,9 @@ stay under `data/raw/` and are never redistributed.
 
 | Dataset | Source | Licence | Tier | Becomes |
 |---|---|---|---|---|
-| KonIQ-10k (Hosu et al. 2020) | [OSF mirror](https://osf.io/hcsdy/); rating counts from [subpic/koniq](https://github.com/subpic/koniq) | database: no licence stated ("freely available to the research community"); the photos are Flickr images under their own licences; rating file MIT | X | 10,073 photos at 1024×768; one Score on technical quality over 5 levels; targets from about 107 raters per photo; the authors' split |
-| CREMA-D (Cao et al. 2014) | [CheyneyComputerScience/CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) | ODbL 1.0 (contents under the Database Contents License) | S | 7,442 clips; one Choice over 6 emotions; targets from about 10 listeners per clip who heard it without the video; splits by actor. The actors' demographics file is never read |
-| THINGSplus (Hebart et al. 2019; Stoinski, Perkuhn & Hebart 2024) | [OSF project jum2f](https://osf.io/jum2f/) | ratings CC BY 4.0; photos CC0 | R | 1,845 objects, each with one public-domain photo; one Score on agreement that it is "something that lives", 7 levels; targets from about 37 raters per object; splits by object. Only the CC0 photos are used, never the password-protected THINGS image set. The raters' age and gender are never read |
+| KonIQ-10k (Hosu et al. 2020) | [OSF mirror](https://osf.io/hcsdy/); rating counts from [subpic/koniq](https://github.com/subpic/koniq) | database: no licence stated ("freely available to the research community"); the photos are Flickr images under their own licences; rating file MIT | X | 10,073 photos at 1024×768; one Score on technical quality over 5 levels; targets from a median of 106 raters per photo; the authors' split |
+| CREMA-D (Cao et al. 2014) | [CheyneyComputerScience/CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) | ODbL 1.0 (contents under the Database Contents License) | S | 7,442 clips; one Choice over 6 emotions; targets from a median of 10 listeners per clip who heard it without the video; splits by actor. The actors' demographics file is never read |
+| THINGSplus (Hebart et al. 2019; Stoinski, Perkuhn & Hebart 2024) | [OSF project jum2f](https://osf.io/jum2f/) | ratings CC BY 4.0; photos CC0 | R | 1,845 objects, each with one public-domain photo; one Score on agreement that it is "something that lives", 7 levels; targets from a median of 37 raters per object; splits by object. Only the CC0 photos are used, never the password-protected THINGS image set. The raters' age and gender are never read |
 
 ### Zero-shot image check
 
@@ -109,7 +109,7 @@ checked the same way (`results/cifar10h_v3d_zero_shot.md`).
 
 | Dataset | Source | Licence | Tier | Becomes |
 |---|---|---|---|---|
-| CIFAR-10H (Peterson et al. 2019) | label counts from [jcpeterson/cifar-10h](https://github.com/jcpeterson/cifar-10h); images: the CIFAR-10 test set (Krizhevsky 2009) from [uoft-cs/cifar10](https://huggingface.co/datasets/uoft-cs/cifar10) | labels CC BY-NC-SA 4.0; the images state no licence | X | 10,000 photos at 32 × 32; one Choice over the 10 classes; targets from about 50 people per photo; split 40% `gold_calib` and 60% `gold_test`. The counts are read without pickle, and the images are checked to be in the counts' order |
+| CIFAR-10H (Peterson et al. 2019) | label counts from [jcpeterson/cifar-10h](https://github.com/jcpeterson/cifar-10h); images: the CIFAR-10 test set (Krizhevsky 2009) from [uoft-cs/cifar10](https://huggingface.co/datasets/uoft-cs/cifar10) | labels CC BY-NC-SA 4.0; the images state no licence | X | 10,000 photos at 32 × 32; one Choice over the 10 classes; targets from a median of 51 people per photo; split 40% `gold_calib` and 60% `gold_test`. The counts are read without pickle, and the images are checked to be in the counts' order |
 
 ### Image and audio for version 1.0
 
@@ -208,7 +208,7 @@ neither released head (both trained on the General v5c mix) trained on any of th
 
 | Dataset | Source | Licence | Tier | Becomes |
 |---|---|---|---|---|
-| Wikipedia Talk Labels, Toxicity (Wulczyn et al. 2017) | [figshare 4563973](https://figshare.com/articles/Wikipedia_Talk_Labels_Toxicity/4563973) | CC0 1.0 | R | Comments from the release's own test split with at least 3 raters (about 10 each); one Score over 5 levels from very toxic to very healthy; 2,040 `gold_calib` and 3,060 `gold_test` rows |
+| Wikipedia Talk Labels, Toxicity (Wulczyn et al. 2017) | [figshare 4563973](https://figshare.com/articles/Wikipedia_Talk_Labels_Toxicity/4563973) | CC0 1.0 | R | Comments from the release's own test split with at least 3 raters (a median of 10 each); one Score over 5 levels from very toxic to very healthy; 1,940 `gold_calib` and 3,060 `gold_test` rows |
 | Stanford Politeness Corpus, Stack Exchange part (Danescu-Niculescu-Mizil et al. 2013) | [ConvoKit](https://convokit.cornell.edu/documentation/stack_politeness.html) | CC BY-SA 3.0 (the Stack Exchange posts) | S | 6,603 requests, 5 raters each; one Score over 5 levels from very impolite to very polite, binned from a 1–25 slider; splits by text: 15% `gold_test`, 10% `gold_calib`, 5% `val`, the rest `train` |
 | Humicroedit (Hossain et al. 2020; SemEval-2020 Task 7) | [Zenodo 3969509](https://zenodo.org/records/3969509) | CC BY 4.0 | R | About 15,000 news headlines with one word edited to be funny, plus FunLines' 8,000, about 5 graders each; one Score over 4 grades from not funny to funny; the task's own splits, its test split becoming `gold_calib` (40%) and `gold_test` (60%) |
 | Conversational Sarcasm Corpus (Jang & Frassinelli 2024) | [hyewon-jang-kn/conversational-sarcasm-corpus](https://github.com/hyewon-jang-kn/conversational-sarcasm-corpus) | MIT | R | 7,036 replies to everyday scenarios, each rated by 4 or 6 other people; one Score over 6 levels of sarcasm; splits by scenario: 15% `gold_test`, 10% `gold_calib`, 5% `val`, the rest `train` |

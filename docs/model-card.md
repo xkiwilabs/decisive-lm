@@ -346,7 +346,7 @@ and in `results/probe_v5c_nts.md`.
 
 **Task calibration** fits a scale and an offset per level on the task's own ratings (guide §10.6). It helps here
 because raters rarely use the ends of this scale, which the head could not know zero-shot. Fitted on toxicity's
-2,040 calibration rows, with P0 given the same step, the head's results against P0's are:
+1,940 calibration rows, with P0 given the same step, the head's results against P0's are:
 - ρ +0.349 against +0.293;
 - MAE 0.229 against 0.277;
 - tie AUROC 0.513 against 0.503;

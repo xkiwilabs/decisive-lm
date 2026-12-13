@@ -181,7 +181,7 @@ def fit_task_calibration(qs: list[QuestionLogits], calib: Calibration, min_quest
     Temperatures fix how spread out the answers are; they cannot fix how raters use a scale. On Wikipedia Talk
     toxicity raters gave 2.6% of their votes to "very toxic" and 1.6% to "very healthy"; P0 and the general heads put
     9–21% there, and were most confident on exactly those items, where raters split. Their confidence then ran
-    against rater agreement (General v4a ρ −0.09); with offsets fitted on 2,040 calibration rows it followed it
+    against rater agreement (General v4a ρ −0.09); with offsets fitted on 1,940 calibration rows it followed it
     (ρ +0.30, MAE 0.38 → 0.23). The offsets carry the raters' base rates for this question, so they belong to the
     task, never to the general head."""
     groups: dict[str, list[QuestionLogits]] = {}

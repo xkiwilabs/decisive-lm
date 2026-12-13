@@ -3,6 +3,13 @@
 All notable changes are recorded here. Versions follow [semantic versioning](https://semver.org/). The release criteria
 for each version are in [docs/RELEASE.md](docs/RELEASE.md).
 
+## Unreleased
+
+- `scripts/rater_counts.py` and `results/rater_counts.md`: raters per item for KonIQ-10k, CREMA-D, THINGSplus,
+  CIFAR-10H and Wikipedia toxicity. The dataset guide (chapter 14) now gives medians.
+- Corrected: Wikipedia toxicity's calibration set has 1,940 rows, not 2,040 (guide chapters 10 and 14, the E4B model
+  card, a comment in `decisivelm/calibrate.py`). No result changes; task calibration was always fitted on all 1,940.
+
 ## 0.1.0 (2026-11-26)
 
 - The toolkit: packed tree attention on Gemma 4 E4B and 26B A4B with separate global and sliding-window masks, the
